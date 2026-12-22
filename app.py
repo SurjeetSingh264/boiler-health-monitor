@@ -568,9 +568,10 @@ if active_page == "🟢 Live Monitor":
         st.markdown(f"**{view_df['timestamp'].iloc[cursor].strftime('%b %d, %Y · %H:%M')}**")
 
     cur = view_df.iloc[cursor]
+    all_so_far = view_df.iloc[: cursor + 1]
     # Keep selected rolling time window so charts stay clean and easy to read
     if window_minutes is None:
-        hist = view_df.iloc[: cursor + 1]
+        hist = all_so_far
     else:
         hist = view_df.iloc[max(0, cursor - (window_minutes - 1)) : cursor + 1]
     risk = float(cur["trip_prob_pct"])
@@ -643,6 +644,8 @@ if active_page == "🟢 Live Monitor":
     else:
         x_start_cut = x_end - pd.Timedelta(minutes=window_minutes)
         win_slice = all_so_far[all_so_far["timestamp"] >= x_start_cut]
+    if win_slice.empty:
+        win_slice = view_df.iloc[[cursor]]
     x_start = win_slice["timestamp"].iloc[0]
 
     r_plot, r_res = _sample_60_points(win_slice, "trip_prob_pct", agg="max", target_pts=60)

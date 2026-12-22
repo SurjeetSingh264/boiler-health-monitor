@@ -1,0 +1,49 @@
+event_id,event_time,event_type,trip_category,simulated_cause,precursor_seconds
+1,2026-01-01 17:53:32,Recovered disturbance,No trip,PA header pressure dip,480
+2,2026-01-02 04:18:34,Trip,Flame failure,Wet coal / poor combustion,249
+3,2026-01-03 05:50:52,Recovered disturbance,No trip,ID fan control disturbance,297
+4,2026-01-04 04:08:35,Trip,Furnace draft high/low,FD fan disturbance,90
+5,2026-01-05 09:32:04,Recovered disturbance,No trip,Clinker fall,13
+6,2026-01-06 14:21:53,Recovered disturbance,No trip,ID fan control disturbance,203
+7,2026-01-07 15:45:07,Trip,Furnace draft high/low,FD fan disturbance,91
+8,2026-01-08 13:25:57,Trip,Furnace draft high/low,Clinker fall,10
+9,2026-01-10 08:25:00,Trip,Flame failure,Coal feed interruption,212
+10,2026-01-11 08:37:21,Recovered disturbance,No trip,PA header pressure dip,214
+11,2026-01-12 15:07:24,Trip,Flame failure,Wet coal / poor combustion,400
+12,2026-01-13 08:32:13,Recovered disturbance,No trip,Coal feed interruption,74
+13,2026-01-16 14:43:12,Trip,Flame failure,PA header pressure dip,289
+14,2026-01-17 12:12:50,Recovered disturbance,No trip,Wet coal / poor combustion,501
+15,2026-01-18 17:24:09,Trip,Furnace draft high/low,ID fan control disturbance,448
+16,2026-01-19 16:43:13,Recovered disturbance,No trip,FD fan disturbance,453
+17,2026-01-21 07:02:45,Trip,Furnace draft high/low,Clinker fall,11
+18,2026-01-23 15:00:45,Trip,Furnace draft high/low,ID fan control disturbance,99
+19,2026-01-24 04:41:11,Recovered disturbance,No trip,FD fan disturbance,321
+20,2026-01-25 14:40:27,Recovered disturbance,No trip,Clinker fall,9
+21,2026-01-26 17:23:45,Trip,Flame failure,Coal feed interruption,480
+22,2026-01-27 03:22:00,Recovered disturbance,No trip,PA header pressure dip,399
+23,2026-01-29 14:06:54,Trip,Flame failure,Wet coal / poor combustion,140
+24,2026-01-30 05:22:24,Recovered disturbance,No trip,Coal feed interruption,174
+25,2026-01-31 10:17:08,Trip,Flame failure,PA header pressure dip,406
+26,2026-02-04 05:56:36,Recovered disturbance,No trip,Wet coal / poor combustion,524
+27,2026-02-05 13:39:50,Trip,Furnace draft high/low,ID fan control disturbance,428
+28,2026-02-06 11:30:18,Trip,Furnace draft high/low,FD fan disturbance,462
+29,2026-02-07 04:48:50,Trip,Furnace draft high/low,Clinker fall,16
+30,2026-02-09 13:51:25,Recovered disturbance,No trip,ID fan control disturbance,257
+31,2026-02-11 16:56:40,Trip,Furnace draft high/low,FD fan disturbance,467
+32,2026-02-12 13:39:13,Recovered disturbance,No trip,Clinker fall,15
+33,2026-02-13 03:30:28,Recovered disturbance,No trip,Coal feed interruption,479
+34,2026-02-14 03:50:05,Recovered disturbance,No trip,PA header pressure dip,143
+35,2026-02-15 16:41:00,Trip,Flame failure,Wet coal / poor combustion,289
+36,2026-02-16 13:22:07,Recovered disturbance,No trip,Coal feed interruption,572
+37,2026-02-17 11:45:02,Trip,Flame failure,PA header pressure dip,349
+38,2026-02-18 09:57:41,Recovered disturbance,No trip,Wet coal / poor combustion,276
+39,2026-02-19 14:03:06,Recovered disturbance,No trip,ID fan control disturbance,517
+40,2026-02-20 15:50:20,Trip,Furnace draft high/low,FD fan disturbance,138
+41,2026-02-21 17:03:28,Recovered disturbance,No trip,Clinker fall,8
+42,2026-02-23 12:37:37,Trip,Furnace draft high/low,ID fan control disturbance,306
+43,2026-02-24 09:44:03,Recovered disturbance,No trip,FD fan disturbance,328
+44,2026-02-25 09:15:26,Trip,Furnace draft high/low,Clinker fall,13
+45,2026-02-26 17:49:07,Recovered disturbance,No trip,Coal feed interruption,216
+46,2026-02-27 03:31:52,Trip,Flame failure,PA header pressure dip,304
+47,2026-02-28 12:00:27,Recovered disturbance,No trip,Wet coal / poor combustion,508
+48,2026-03-01 10:47:29,Trip,Flame failure,Coal feed interruption,122
